@@ -8,6 +8,8 @@
 
 - `./mvnw test`
 - `./mvnw clean package`
+- `./mvnw -P release verify`
+- `./mvnw -P release clean deploy`
 
 ## Abgedeckte Tests
 
@@ -19,14 +21,20 @@
 
 ## Release-Status
 
-- `./mvnw -P release verify` wurde bis zum Signatur-Schritt ausgefuehrt
-- aktueller Blocker: kein default secret key in `gpg`
-- Signaturdateien koennen erst nach Import oder Erstellung eines passenden GPG-Schluessels erzeugt werden
+- erfolgreich in Maven Central veroeffentlicht
+- GAV: `de.pdfzus:pdf-zusammenfuegen:0.1.0`
+- Central-Pfad: `https://repo1.maven.org/maven2/de/pdfzus/pdf-zusammenfuegen/0.1.0/`
+- Deployment-ID: `fbff3446-78a2-4f9c-90a8-77a802a2417e`
 
 ## Artefakte in diesem Ordner
 
 - `pdf-zusammenfuegen-0.1.0.jar`
+- `pdf-zusammenfuegen-0.1.0.jar.asc`
 - `pdf-zusammenfuegen-0.1.0-sources.jar`
+- `pdf-zusammenfuegen-0.1.0-sources.jar.asc`
 - `pdf-zusammenfuegen-0.1.0-javadoc.jar`
+- `pdf-zusammenfuegen-0.1.0-javadoc.jar.asc`
 - `pdf-zusammenfuegen-0.1.0.pom`
+- `pdf-zusammenfuegen-0.1.0.pom.asc`
 - `SHA256SUMS`
+- `central-bundle.zip`
