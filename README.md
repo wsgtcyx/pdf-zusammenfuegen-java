@@ -15,7 +15,7 @@ Projekt-Website und Online-Tool: [https://pdfzus.de/](https://pdfzus.de/)
 
 ```xml
 <dependency>
-  <groupId>io.github.wsgtcyx</groupId>
+  <groupId>de.pdfzus</groupId>
   <artifactId>pdf-zusammenfuegen</artifactId>
   <version>0.1.0</version>
 </dependency>

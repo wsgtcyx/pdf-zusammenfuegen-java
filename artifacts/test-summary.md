@@ -1,7 +1,7 @@
 # Test Summary
 
 - Datum: 2026-03-11
-- Projekt: `io.github.wsgtcyx:pdf-zusammenfuegen:0.1.0`
+- Projekt: `de.pdfzus:pdf-zusammenfuegen:0.1.0`
 - Website: [https://pdfzus.de/](https://pdfzus.de/)
 
 ## Erfolgreiche Checks

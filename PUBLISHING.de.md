@@ -1,6 +1,6 @@
 # Publishing fuer Maven Central
 
-Dieses Projekt ist fuer die Veroeffentlichung unter `io.github.wsgtcyx:pdf-zusammenfuegen` ueber die Central Publisher Portal Pipeline vorbereitet.
+Dieses Projekt ist fuer die Veroeffentlichung unter `de.pdfzus:pdf-zusammenfuegen` ueber die Central Publisher Portal Pipeline vorbereitet.
 
 Projekt-Website: [https://pdfzus.de/](https://pdfzus.de/)
 
@@ -15,7 +15,7 @@ Projekt-Website: [https://pdfzus.de/](https://pdfzus.de/)
 ## Was du uebernehmen musst
 
 1. In [Central Portal](https://central.sonatype.com/) einloggen.
-2. Namespace `io.github.wsgtcyx` bestaetigen.
+2. Namespace `de.pdfzus` bestaetigen.
 3. Unter [User Tokens](https://central.sonatype.com/usertoken) einen Token erzeugen.
 4. Deinen GPG- oder PGP-Privatschluessel lokal importieren.
 5. Falls das GitHub-Repository noch nicht existiert: `wsgtcyx/pdf-zusammenfuegen-java` oeffentlich anlegen.
